@@ -1,0 +1,209 @@
+function add(){
+    console.log(arguments);
+}
+undefined
+add();
+VM170:2 Arguments [callee: ƒ, Symbol(Symbol.iterator): ƒ]
+undefined
+function add(){
+    console.log(arguments.length);
+}
+undefined
+add();
+VM231:2 0
+undefined
+add(10);
+VM231:2 1
+undefined
+add(10,20);
+VM231:2 2
+undefined
+add(10,20,30);
+VM231:2 3
+undefined
+add(10,20,"AMit",30);
+VM231:2 4
+undefined
+console.dir(add);
+VM424:1 ƒ add()length: 0name: "add"prototype: {}arguments: nullcaller: null[[FunctionLocation]]: VM231:1[[Prototype]]: ƒ ()[[Scopes]]: Scopes[1]
+undefined
+add.name
+'add'
+add.length;
+0
+typeof add;
+'function'
+function add(){
+    var sum = 0;
+    for(var i = 0; i<arguments.length; i++){
+        sum = sum + arguments[i];
+    }
+    return sum;
+    //console.log(arguments.length);
+}
+undefined
+add();
+0
+add(1,2,3,4,5);
+15
+add(1,2,"3",4,5);
+'3345'
+3 + "3"
+'33'
+"33"+4+5
+'3345'
+[] + []
+''
+typof [];
+VM762:1 Uncaught SyntaxError: Unexpected token ']' (at VM762:1:8)
+typeof [];
+'object'
+var arr = [];
+undefined
+typeof arr;
+'object'
+arr instanceof Array;
+true
+typeof Array;
+'function'
+var e = new Array();
+undefined
+e;
+[]
+arr;
+[]
+typeof e;
+'object'
+e instanceof Array;
+true
+var f = new Date();
+undefined
+typeof f;
+'object'
+typeof e;
+'object'
+e instanceof Date;
+false
+e instanceof Array;
+true
+f instanceof Date;
+true
+typeof e;
+'object'
+typeof "amit"
+'string'
+typeof typeof;
+VM1403:1 Uncaught SyntaxError: Unexpected token ';' (at VM1403:1:14)
+typeof instanceof;
+VM1477:1 Uncaught SyntaxError: Unexpected token 'instanceof' (at VM1477:1:8)
+typeof(e);
+'object'
+typeof e;
+'object'
+typeof ((10+20)-3);
+'number'
+e instanceof Array;
+true
+e;
+[]length: 0[[Prototype]]: Array(0)
+console.dir(e);
+VM1660:1 Array(0)length: 0[[Prototype]]: Array(0)at: ƒ at()concat: ƒ concat()constructor: ƒ Array()copyWithin: ƒ copyWithin()entries: ƒ entries()every: ƒ every()fill: ƒ fill()filter: ƒ filter()find: ƒ find()findIndex: ƒ findIndex()findLast: ƒ findLast()findLastIndex: ƒ findLastIndex()flat: ƒ flat()flatMap: ƒ flatMap()forEach: ƒ forEach()includes: ƒ includes()indexOf: ƒ indexOf()join: ƒ join()keys: ƒ keys()lastIndexOf: ƒ lastIndexOf()length: 0map: ƒ map()pop: ƒ pop()push: ƒ push()reduce: ƒ reduce()reduceRight: ƒ reduceRight()reverse: ƒ reverse()shift: ƒ shift()slice: ƒ slice()some: ƒ some()sort: ƒ sort()splice: ƒ splice()toLocaleString: ƒ toLocaleString()toReversed: ƒ toReversed()toSorted: ƒ toSorted()toSpliced: ƒ toSpliced()toString: ƒ toString()unshift: ƒ unshift()values: ƒ values()with: ƒ with()Symbol(Symbol.iterator): ƒ values()Symbol(Symbol.unscopables): {at: true, copyWithin: true, entries: true, fill: true, find: true, …}[[Prototype]]: Object
+undefined
+e.push(1000);
+1
+e;
+[1000]
+e.push(2000);
+2
+e;
+(2) [1000, 2000]
+var e = [10,20,30];
+undefined
+typeof e;
+'object'
+e instanceof Array;
+true
+e.push(1000);
+4
+e;
+(4) [10, 20, 30, 1000]
+console.dir(e);
+VM1964:1 Array(4)0: 101: 202: 303: 1000length: 4[[Prototype]]: Array(0)
+undefined
+e.__proto__;
+[at: ƒ, concat: ƒ, copyWithin: ƒ, fill: ƒ, find: ƒ, …]
+e.__proto__ == Array.prototype;
+true
+e[0];
+10
+e.length;
+4
+e.__proto__.push;
+ƒ push() { [native code] }
+e.push;
+ƒ push() { [native code] }
+e.push == e.__proto__.push;
+true
+Array.prototype.amit = function(){
+    console.log("I am the New Function in Array ");
+}
+ƒ (){
+    console.log("I am the New Function in Array ");
+}
+var w = [10,20,30];
+undefined
+w.push(999);
+4
+w.amit();
+VM2381:2 I am the New Function in Array 
+undefined
+var arr = [10,20,30];
+undefined
+arr instanceof Array;
+true
+arr.__proto__ == Array.prototype;
+true
+show();
+function show(){
+    console.log("I am the show ");
+}
+VM2747:3 I am the show 
+undefined
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show();
+console.log("Now E1 is ", e1)
+function show(n){
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z);
+    var m = 99;
+    console.log(" I am the m again ",m); 
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM3057:1 I am the Code  undefined
+VM3057:6 I am the m  undefined
+VM3057:7 I am the Z  undefined
+VM3057:9  I am the m again  99
+VM3057:11 I am the show  NaN
+VM3057:4 Now E1 is  1000
+undefined
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show(66);
+console.log("Now E1 is ", e1)
+function show(n){
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z);
+    var m = 99;
+    console.log(" I am the m again ",m); 
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM3064:1 I am the Code  1000
+VM3064:6 I am the m  undefined
+VM3064:7 I am the Z  undefined
+VM3064:9  I am the m again  99
+VM3064:11 I am the show  165
+VM3064:4 Now E1 is  1000
+undefined
