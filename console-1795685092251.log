@@ -1,0 +1,108 @@
+var arr  = [10,20];
+undefined
+arr.amit();
+VM83:1 Uncaught TypeError: arr.amit is not a function
+    at <anonymous>:1:5
+(anonymous) @ VM83:1
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show(66);
+console.log("Now E1 is ", e1)
+function show(n){
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z);
+    var m = 99;
+    console.log(" I am the m again ",m); 
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM87:1 I am the Code  undefined
+VM87:6 I am the m  undefined
+VM87:7 I am the Z  undefined
+VM87:9  I am the m again  99
+VM87:11 I am the show  165
+VM87:4 Now E1 is  1000
+undefined
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show(66);
+console.log("Now E1 is ", e1)
+function show(n){
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z);
+    var m = 99;
+    console.log(" I am the m again ",m);
+    var m = 888;
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM100:1 I am the Code  1000
+VM100:6 I am the m  undefined
+VM100:7 I am the Z  undefined
+VM100:9  I am the m again  99
+VM100:12 I am the show  954
+VM100:4 Now E1 is  1000
+undefined
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show(66);
+console.log("Now E1 is ", e1)
+function show(n){
+    var e1 = 88888;
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z, " E1 " , e1);
+    var m = 99;
+    console.log(" I am the m again ",m);
+    var m = 888;
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM152:1 I am the Code  1000
+VM152:7 I am the m  undefined
+VM152:8 I am the Z  undefined  E1  88888
+VM152:10  I am the m again  99
+VM152:13 I am the show  954
+VM152:4 Now E1 is  1000
+undefined
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show(66);
+console.log("Now E1 is ", e1)
+function show(n){
+    //var e1 = 88888;
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z, " E1 " , e1);
+    var m = 99;
+    console.log(" I am the m again ",m);
+    var m = 888;
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM156:1 I am the Code  1000
+VM156:7 I am the m  undefined
+VM156:8 I am the Z  undefined  E1  1000
+VM156:10  I am the m again  99
+VM156:13 I am the show  954
+VM156:4 Now E1 is  1000
+undefined
+console.log("I am the Code ", e1);
+var e1 = 1000;
+show(66);
+console.log("Now E1 is ", e1)
+function show(n){
+    //var e1 = 88888;
+    console.log("I am the m " , m);
+    console.log("I am the Z ", z, " E1 " , e33);
+    var m = 99;
+    console.log(" I am the m again ",m);
+    var m = 888;
+    var z = m + n;
+    console.log("I am the show ", z);
+}
+VM170:1 I am the Code  1000
+VM170:7 I am the m  undefined
+VM170:8 Uncaught ReferenceError: e33 is not defined
+    at show (<anonymous>:8:44)
+    at <anonymous>:3:1
+show @ VM170:8
+(anonymous) @ VM170:3

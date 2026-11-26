@@ -1,0 +1,109 @@
+function a(){
+    b();
+    console.log("A");
+}
+function b(){
+    c();
+    console.log("B");
+}
+function c(){
+    d();
+    console.log("C");
+}
+function d(){
+    console.log("D");
+}
+a();
+VM298:14 D
+VM298:11 C
+VM298:7 B
+VM298:3 A
+undefined
+function a(){
+    b();
+    console.log("A");
+}
+function b(){
+    c();
+    console.log("B");
+}
+function c(){
+    d();
+    console.log("C");
+}
+function d(){
+    throw new Error("ERROR IN D.... ");
+    console.log("D");
+}
+a();
+VM335:14 Uncaught Error: ERROR IN D.... 
+    at d (<anonymous>:14:11)
+    at c (<anonymous>:10:5)
+    at b (<anonymous>:6:5)
+    at a (<anonymous>:2:5)
+    at <anonymous>:17:1
+d @ VM335:14
+c @ VM335:10
+b @ VM335:6
+a @ VM335:2
+(anonymous) @ VM335:17
+function a(){
+    b();
+    console.log("A");
+}
+function b(){
+    c();
+    console.log("B");
+}
+function c(){
+    d();
+    console.log("C");
+}
+function d(){
+    throw new Error("ERROR IN D.... ");
+    console.log("D");
+}
+a();
+console.log("Keep Running ");
+VM675:14 Uncaught Error: ERROR IN D.... 
+    at d (<anonymous>:14:11)
+    at c (<anonymous>:10:5)
+    at b (<anonymous>:6:5)
+    at a (<anonymous>:2:5)
+    at <anonymous>:17:1
+d @ VM675:14
+c @ VM675:10
+b @ VM675:6
+a @ VM675:2
+(anonymous) @ VM675:17
+function a(){
+    b();
+    console.log("A");
+}
+function b(){
+    c();
+    console.log("B");
+}
+function c(){
+    d();
+    console.log("C");
+}
+function d(){
+    throw new Error("ERROR IN D.... ");
+    console.log("D");
+}
+try{
+a();
+}
+catch(err){
+    console.log('I caught it ', err);
+}
+console.log("Keep Running... ");
+VM684:21 I caught it  Error: ERROR IN D.... 
+    at d (<anonymous>:14:11)
+    at c (<anonymous>:10:5)
+    at b (<anonymous>:6:5)
+    at a (<anonymous>:2:5)
+    at <anonymous>:18:1
+VM684:23 Keep Running... 
+undefined
